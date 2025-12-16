@@ -1,0 +1,247 @@
+.button {
+    width: 274px;
+    right: 0;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+    height: 49px;
+    align-self: center;
+    align-content: flex-start;
+    flex-direction: column;
+    left: 0;
+    position: relative;
+    margin-top: 13px;
+    margin-right: 13px;
+    margin-bottom: 13px;
+    margin-left: 13px;
+    font-size: 16px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    opacity: 1;
+}
+
+.header {
+    -unity-font-definition: url("project://database/Assets/Fonts/Jersey10-Regular.ttf?fileID=12800000&guid=b79ff574bffc551418f61c32ebd2a2cb&type=3#Jersey10-Regular");
+    font-size: 70px;
+    -unity-text-align: upper-left;
+    -unity-font-style: normal;
+    margin-top: 51px;
+    margin-right: 30px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    -unity-text-outline-color: rgb(29, 180, 10);
+    -unity-text-outline-width: 1.5px;
+}
+
+.rectangle1 {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    -unity-text-align: upper-center;
+    border-top-width: 4px;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-left-width: 4px;
+    border-left-color: rgb(29, 180, 10);
+    border-right-color: rgb(29, 180, 10);
+    border-top-color: rgb(29, 180, 10);
+    border-bottom-color: rgb(29, 180, 10);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    opacity: 1;
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+    -unity-text-outline-width: 0;
+    -unity-text-outline-color: rgb(0, 0, 0);
+    -unity-slice-left: 0;
+    -unity-slice-top: 0;
+    -unity-slice-right: 0;
+    -unity-slice-bottom: 0;
+    -unity-background-scale-mode: stretch-to-fill;
+    background-position-x: center;
+    background-position-y: center;
+    top: 65px;
+    left: 667px;
+    position: absolute;
+}
+
+.mainbutton {
+    font-size: 16px;
+}
+
+.button:hover {
+    border-left-color: rgb(29, 180, 10);
+    border-right-color: rgb(29, 180, 10);
+    border-top-color: rgb(29, 180, 10);
+    border-bottom-color: rgb(29, 180, 10);
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    transition-duration: 0s;
+    transition-timing-function: ease;
+    font-size: 15px;
+    -unity-text-align: middle-center;
+    -unity-background-image-tint-color: rgb(38, 38, 38);
+    opacity: 1;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    text-shadow: 1px 0 5px rgb(29, 180, 10);
+}
+
+.playablelevel {
+    background-color: rgb(0, 0, 0);
+    width: 400px;
+    height: 250px;
+    justify-content: flex-start;
+    align-self: center;
+    align-items: center;
+    position: absolute;
+}
+
+.levelpreview {
+    background-color: rgb(255, 255, 255);
+    width: 363px;
+    height: 174px;
+    border-top-width: 0;
+    position: absolute;
+    top: 21px;
+    left: 17px;
+}
+
+.playablelevel {
+    background-color: rgb(0, 0, 0);
+    width: 400px;
+    height: 250px;
+    justify-content: flex-start;
+    align-self: center;
+    align-items: center;
+    border-left-color: rgb(29, 178, 10);
+    border-right-color: rgb(29, 178, 10);
+    border-top-color: rgb(29, 178, 10);
+    border-bottom-color: rgb(29, 178, 10);
+    border-top-width: 1.5px;
+    border-right-width: 1.5px;
+    border-bottom-width: 1.5px;
+    border-left-width: 1.5px;
+}
+
+.lockedlevel {
+    background-color: rgb(0, 0, 0);
+    border-left-color: rgb(255, 0, 0);
+    border-right-color: rgb(255, 0, 0);
+    border-top-color: rgb(255, 0, 0);
+    border-bottom-color: rgb(255, 0, 0);
+    border-top-width: 1.5px;
+    border-right-width: 1.5px;
+    border-bottom-width: 1.5px;
+    border-left-width: 1.5px;
+    align-self: auto;
+    justify-content: center;
+    align-items: flex-start;
+    top: auto;
+    position: absolute;
+    width: 400px;
+    height: 250px;
+}
+
+.levellabel {
+    -unity-font-definition: url("project://database/Assets/Fonts/Jersey10-Regular.ttf?fileID=12800000&guid=b79ff574bffc551418f61c32ebd2a2cb&type=3#Jersey10-Regular");
+    font-size: 39px;
+    border-left-color: rgb(29, 180, 10);
+    border-right-color: rgb(29, 180, 10);
+    border-top-color: rgb(29, 180, 10);
+    border-bottom-color: rgb(29, 180, 10);
+    -unity-text-outline-color: rgb(29, 180, 10);
+    -unity-text-outline-width: 1.5px;
+    color: rgb(0, 0, 0);
+    top: 190px;
+    left: 154px;
+    bottom: 0;
+}
+
+.playbutton {
+    background-image: url("project://database/Assets/Polygon%201.png?fileID=2800000&guid=62be1397f937e974abedac893a744e22&type=3#Polygon 1");
+    background-color: rgba(0, 0, 0, 0);
+    color: rgba(27, 27, 27, 0);
+    width: 68px;
+    height: 32px;
+}
+
+.Data {
+    width: 363px;
+    height: 174px;
+    left: 17px;
+    top: 21px;
+    position: absolute;
+    background-color: rgb(0, 0, 0);
+    opacity: 0.7;
+    border-left-color: rgb(29, 178, 10);
+    border-right-color: rgb(29, 178, 10);
+    border-top-color: rgb(29, 178, 10);
+    border-bottom-color: rgb(29, 178, 10);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+}
+
+.DataTextFont {
+    -unity-text-outline-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0);
+    -unity-text-outline-width: 1px;
+    color: rgb(29, 178, 10);
+    font-size: 21px;
+    -unity-font-definition: resource('FlatSkin/Font/Roboto-Bold');
+    align-items: flex-start;
+    justify-content: center;
+    position: relative;
+    padding-top: -2px;
+}
+
+.DataLabelSize {
+    width: auto;
+    height: 45px;
+    top: auto;
+    align-items: flex-start;
+    align-content: flex-start;
+    align-self: flex-start;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.unity-float-field__input {
+    background-color: rgba(255, 255, 255, 0);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    -unity-text-align: upper-right;
+    color: rgb(221, 0, 0);
+}
+
+.unity-integer-field__input {
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0);
+    left: auto;
+    align-self: stretch;
+    justify-content: space-around;
+    align-content: flex-start;
+    -unity-text-align: upper-right;
+    color: rgb(221, 0, 0);
+}

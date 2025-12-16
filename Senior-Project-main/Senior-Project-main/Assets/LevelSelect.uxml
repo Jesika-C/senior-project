@@ -1,0 +1,35 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/StyleSheet.uss?fileID=7433441132597879392&amp;guid=619a28222d29cc94abee2ea03978af39&amp;type=3#StyleSheet" />
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(38, 38, 38); border-left-color: rgb(149, 149, 149); border-right-color: rgb(149, 149, 149); border-top-color: rgb(149, 149, 149); border-bottom-color: rgb(149, 149, 149);">
+        <ui:VisualElement name="Level1Locked" class="lockedlevel" style="flex-grow: 1; top: 250px; left: 760px; display: flex;">
+            <ui:VisualElement class="levelpreview" style="flex-grow: 1;" />
+            <ui:VisualElement style="flex-grow: 1; position: absolute; background-image: url(&quot;project://database/Assets/Lock.png?fileID=2800000&amp;guid=72eb4eb758c1526409f2ef20b3b33364&amp;type=3#Lock&quot;); background-color: rgba(0, 0, 0, 0); width: 70px; height: 74px; top: 72px; left: 165px;" />
+            <ui:Label text="Level 1" class="levellabel" style="left: 157px; top: 95px; -unity-text-outline-color: rgb(255, 0, 0);" />
+        </ui:VisualElement>
+        <ui:VisualElement class="rectangle1" style="flex-grow: 1; left: 667px; top: 65px; width: 587px; height: 116px; position: absolute; justify-content: space-around; align-self: center; align-content: flex-start; align-items: stretch; text-shadow: 0 0 10px rgb(29, 180, 10); background-color: rgba(0, 0, 0, 0.23); display: flex;">
+            <ui:Label text="Level  Select" class="header" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/Jersey10-Regular.ttf?fileID=12800000&amp;guid=b79ff574bffc551418f61c32ebd2a2cb&amp;type=3#Jersey10-Regular&quot;); font-size: 96px; top: -18px; left: 0; position: relative; -unity-text-align: middle-center; white-space: nowrap; text-overflow: clip; align-content: flex-start; align-self: center; justify-content: flex-start;" />
+        </ui:VisualElement>
+        <ui:VisualElement class="playablelevel" style="flex-grow: 1; top: 250px; left: 267px; display: flex;">
+            <ui:VisualElement name="VisualElement" class="levelpreview" style="flex-grow: 1; display: flex;" />
+            <ui:VisualElement name="LevelScreen" style="flex-grow: 1; display: flex;">
+                <ui:Button text="Button" name="Button1" class="playbutton" style="top: 206px; left: 168px; -unity-text-outline-color: rgba(0, 0, 0, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; width: 27px; height: 25px;" />
+                <ui:Label text="Level 0" class="levellabel" style="position: absolute; display: flex; left: -27px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Screen" class="Data" style="flex-grow: 1; opacity: 0.7; visibility: visible; position: absolute; left: 286px; top: 273px; display: flex;" />
+        <ui:VisualElement name="DataScreen" style="flex-grow: 1; width: 363px; height: 174px; position: absolute; top: 274px; left: 289px; display: flex;">
+            <ui:Label text="DATA" class="DataTextFont" style="justify-content: flex-start; align-self: center; font-size: 25px; color: rgb(0, 0, 0); -unity-text-outline-color: rgb(29, 178, 10); display: flex; position: absolute;" />
+            <ui:IntegerField label="Eliminations" value="0" name="EliminationField" class="DataTextFont DataLabelSize unity-integer-field__input" style="height: 45px; width: 361px; align-items: flex-start; justify-content: space-between; align-self: auto; align-content: auto; padding-top: 0; -unity-text-align: upper-left; margin-bottom: 0; white-space: nowrap; text-overflow: clip; margin-left: 0; margin-top: 0; margin-right: 0; -unity-font-style: normal; color: rgb(29, 178, 10); position: absolute; top: 125px;" />
+            <ui:FloatField label="Best Time" value="0" name="BestTimeField" max-length="5" password="false" class="DataTextFont DataLabelSize" style="width: 361px; margin-bottom: 0; padding-top: 0; margin-top: 0; margin-left: 0; margin-right: 0; position: absolute; top: 80px;" />
+            <ui:FloatField label="Time Given" name="TimeGivenField" focusable="false" max-length="5" value="15" enabled="true" class="DataTextFont" style="width: 361px; -unity-text-align: upper-left; margin-bottom: 0; padding-top: 0; margin-top: 0; margin-left: 0; margin-right: 0; color: rgb(29, 178, 10); top: 38px;" />
+            <ui:Button text="Infiltrate" name="InfiltrateButton" class="button" style="top: 118px; width: 166px; height: 35px; left: 0; justify-content: flex-start; align-items: flex-start; border-left-color: rgb(29, 178, 10); border-right-color: rgb(29, 178, 10); border-top-color: rgb(29, 178, 10); border-bottom-color: rgb(29, 178, 10); background-color: rgb(43, 43, 43); color: rgb(0, 255, 9); display: flex; align-content: auto; align-self: center;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="Level1" class="playablelevel" style="flex-grow: 1; top: 250px; left: 760px; display: flex;">
+            <ui:VisualElement name="VisualElement" class="levelpreview" style="flex-grow: 1; display: flex;" />
+            <ui:VisualElement name="LevelScreen" style="flex-grow: 1; display: flex;">
+                <ui:Button text="Button" name="Button1" class="playbutton" style="top: 206px; left: 168px; -unity-text-outline-color: rgba(0, 0, 0, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; width: 27px; height: 25px;" />
+                <ui:Label text="Level 1" class="levellabel" style="position: absolute; display: flex; left: -27px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
